@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Try a sample shop chatbot for order updates, returns, and human handoff.">
+<title>Examples · Ruchik AI</title>
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="stylesheet" href="styles.css?v=5">
+<script src="app.js?v=5" defer></script>
+<script src="demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap header-inner">
+  <a class="brand" href="index.html" aria-label="Ruchik AI home"><span class="brand-mark" aria-hidden="true"></span><span>ruchik ai</span></a>
+  <nav class="nav" aria-label="Main navigation"><a href="index.html">Product</a><a href="examples.html" aria-current="page">Examples</a><a href="pricing.html">Pricing</a></nav>
+  <button class="button button-outline contact-trigger" type="button">Contact us <span class="arrow" aria-hidden="true">↗</span></button>
+</div></header>
+<main id="main" class="wrap inside">
+<div class="page-heading"><h1>Try the chatbot.</h1><p>Pick a business and try a customer question. See the reply, the record it used, and when it asks a person to help.</p></div>
+<div class="demo-controls">
+  <div class="field"><label for="demo-business">Sample business</label><select id="demo-business"><option value="store">Online shop</option><option value="service">Appointment business</option><option value="creator">Creator website</option></select></div>
+  <div class="field"><label for="demo-language">Conversation language</label><select id="demo-language"><option value="en">English</option><option value="hi">Hinglish</option></select></div>
+  <div class="field"><label for="demo-channel">Chat preview</label><select id="demo-channel"><option value="web">Website</option><option value="messaging">Messaging</option></select></div>
+</div>
+<div class="demo-layout">
+  <section class="fake-browser" aria-label="Sample business">
+    <div class="browser-bar"><span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="demo-caption">Sample website · Fictional records</span><span></span></div>
+    <div class="store">
+      <div class="store-nav"><strong id="demo-brand">FIELD SUPPLY</strong><span id="demo-category">Everyday carry</span></div>
+      <div class="store-content"><div><h2 id="demo-title">The Daypack.</h2><p id="demo-description">A small pack for your daily commute.</p><span class="store-price" id="demo-price">₹1,490</span></div><div class="pack-art" id="demo-bag" aria-hidden="true"><span class="bag-handle"></span><span class="bag-body"><i></i><b></b></span></div><div class="sample-art" id="demo-art" aria-hidden="true" hidden></div></div>
+      <button class="chat-launch button button-primary" id="chat-toggle" type="button" aria-controls="chat-panel" aria-expanded="false"><span data-icon="chat" aria-hidden="true"></span><span id="chat-toggle-text">Chat with us</span></button>
+      <section id="chat-panel" class="chat-panel" aria-label="Ruchik AI sample chat" hidden>
+        <div class="chat-head"><div><strong>Ruchik AI</strong><small id="chat-subtitle">Sample website chat</small></div><button id="reset-chat" class="icon-button" type="button">Reset chat</button></div>
+        <div class="chat-log" role="log" aria-live="polite"><p class="bubble bot">Hi! I can check an order, explain returns, or show how a handoff works.</p></div>
+        <form class="chat-form"><label class="sr-only" for="chat-input">Your message</label><input id="chat-input" placeholder="Ask about order 1042…" maxlength="250" autocomplete="off" required><button class="button button-primary" type="submit">Send</button></form>
+      </section>
+    </div>
+  </section>
+  <aside class="prompts">
+    <h2>Try a question</h2>
+    <div id="demo-prompts"></div>
+    <section class="reply-inspector" aria-labelledby="inspector-title">
+      <h3 id="inspector-title">How it answered</h3>
+      <div id="demo-trace" role="status"><p>Ask a question to see what the chatbot checked.</p></div>
+      <button id="read-reply" class="icon-button" type="button" hidden>Read reply aloud</button>
+    </section>
+    <p>This demo uses fictional records and scripted replies. Messaging is simulated.</p>
+  </aside>
+</div>
+</main>
+<footer class="footer"><div class="wrap foot-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>ruchik ai</span></a><span>AI-assisted customer support.</span><nav aria-label="Footer navigation"><a href="examples.html">Examples</a><a href="pricing.html">Pricing</a></nav></div></footer>
+<dialog class="contact" aria-labelledby="contact-title">
+  <form method="dialog" class="contact-close"><button class="icon-button" aria-label="Close contact form">×</button></form>
+  <h2 id="contact-title">Contact us</h2>
+  <p>Tell us what you’d like your chatbot to help with.</p>
+  <form id="contact-form" method="post">
+    <input type="hidden" name="_subject" value="New Ruchik AI inquiry">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next">
+    <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+    <label>Your email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+    <input type="hidden" name="Visitor email">
+    <label>What are you looking for? <textarea name="message" rows="4" maxlength="3000" required></textarea></label>
+    <p class="form-note">FormSubmit handles the form. You can also <a href="mailto:urwithmudit@gmail.com">email us directly</a>.</p>
+    <button class="button button-primary" id="contact-submit" type="submit">Send inquiry</button>
+    <p class="form-note" id="contact-status" role="status"></p>
+  </form>
+</dialog>
+</body>
+</html>
+
