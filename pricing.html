@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore proposed free, monthly, usage-based, and enterprise plans.">
+<title>Pricing · Ruchik AI</title>
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="stylesheet" href="styles.css?v=5">
+<script src="app.js?v=5" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap header-inner">
+  <a class="brand" href="index.html" aria-label="Ruchik AI home"><span class="brand-mark" aria-hidden="true"></span><span>ruchik ai</span></a>
+  <nav class="nav" aria-label="Main navigation"><a href="index.html">Product</a><a href="examples.html">Examples</a><a href="pricing.html" aria-current="page">Pricing</a></nav>
+  <button class="button button-outline contact-trigger" type="button">Contact us <span class="arrow" aria-hidden="true">↗</span></button>
+</div></header>
+<main id="main" class="wrap inside">
+<div class="page-heading"><h1>Pricing</h1><p>Start free or choose how you’d like to pay as your support volume grows.</p><p class="fine-print">Proposed launch plans in Indian rupees. Billing and sign-up are pending.</p></div>
+<div class="pricing-grid">
+  <article class="plan"><h2>Free</h2><p>For an individual or a first website.</p><div class="price">₹0 <small>/ month</small></div><ul><li>1 chatbot on 1 website</li><li>50 AI conversations per month</li><li>Answers from your help content</li></ul><a class="button button-outline" href="examples.html">Try the demo <span class="arrow" aria-hidden="true">↗</span></a></article>
+  <article class="plan featured"><h2>Starter</h2><p>For small businesses with steady traffic.</p><div class="price">₹999 <small>/ month</small></div><ul><li>1 chatbot and 500 conversations per month</li><li>Send unanswered chats to a person</li><li>Review past conversations</li></ul><button class="button button-primary contact-trigger" data-plan="Starter" type="button">Ask about Starter <span class="arrow" aria-hidden="true">↗</span></button></article>
+  <article class="plan"><h2>Pay per resolution</h2><p>For teams with uneven support demand.</p><div class="price">₹8 <small>/ resolved chat</small></div><ul><li>Pay when the customer confirms their issue is solved</li><li>Human handoffs are free</li><li>Set a monthly spend limit</li></ul><button class="button button-outline contact-trigger" data-plan="Pay per resolution" type="button">Ask about usage pricing <span class="arrow" aria-hidden="true">↗</span></button></article>
+  <article class="plan"><h2>Enterprise</h2><p>For businesses with specific support needs.</p><div class="price">Custom</div><ul><li>Multiple sites and teams</li><li>Order or helpdesk connections</li><li>Agreed limits and support</li></ul><button class="button button-outline contact-trigger" data-plan="Enterprise" type="button">Discuss your needs <span class="arrow" aria-hidden="true">↗</span></button></article>
+</div>
+<section class="pricing-details">
+  <div><h2>Estimate your cost</h2><p>Pay-per-resolution example. Enter how many chats customers would confirm as solved in a month.</p></div>
+  <div class="calculator"><label for="volume">Resolved chats per month</label><input type="number" id="volume" min="0" max="1000000" step="1" value="100"><output id="estimate" for="volume" aria-live="polite">₹800 per month</output></div>
+</section>
+<section class="pricing-details local-pricing">
+  <div><h2>Local deployment</h2><p>Run the chatbot model and document search on infrastructure you control.</p></div>
+  <div><p>Setup and support are quoted separately, based on your infrastructure and the systems you want to connect.</p><a class="text-link" href="index.html#local-deployment">See how local deployment works</a></div>
+</section>
+<section class="pricing-details price-sources">
+  <h2>How these models compare</h2>
+  <div><p><strong>Conversation limits.</strong> Tidio offers a one-time free allowance of 50 AI conversations and paid plans with monthly allowances. Ruchik’s proposed Free allowance would renew monthly. <a href="https://help.tidio.com/articles/lyro-main/">Tidio pricing details</a></p>
+  <p><strong>Pay per outcome.</strong> Fin lists US$0.99 per outcome and also sells helpdesk plans by seat. Gorgias combines helpdesk ticket allowances with a fee when its chatbot resolves an interaction on its own. Ruchik proposes billing when the customer confirms their issue was solved. <a href="https://www.intercom.com/pricing">Fin pricing</a> · <a href="https://helpcenter.gorgias.com/en-US/what-counts-as-a-billable-ticket-or-automated-interaction-199385">Gorgias pricing</a></p>
+  <p><strong>Enterprise quotes.</strong> Ada offers both per-conversation and per-resolution pricing for enterprise teams. Ruchik’s Enterprise proposal leaves room to agree on volume, integrations, and support together. <a href="https://www.ada.cx/platform/">Ada’s enterprise model</a></p></div>
+</section>
+<section class="pricing-faq">
+  <h2>Pricing questions</h2>
+  <details><summary>What counts as one conversation?</summary><p>A conversation is one support chat, even when a customer sends several messages in it.</p></details>
+  <details><summary>When would I pay for a resolution?</summary><p>Under the proposed plan, a resolution counts once the customer confirms the chatbot solved the issue. A chat passed to staff would be free under this model.</p></details>
+  <details><summary>Can I try it before choosing a plan?</summary><p>Yes. <a href="examples.html">Open the interactive demo</a> to try sample conversations. The plans on this page are proposals and billing hasn't opened.</p></details>
+</section>
+</main>
+<footer class="footer"><div class="wrap foot-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>ruchik ai</span></a><span>AI-assisted customer support.</span><nav aria-label="Footer navigation"><a href="examples.html">Examples</a><a href="pricing.html">Pricing</a></nav></div></footer>
+<dialog class="contact" aria-labelledby="contact-title">
+  <form method="dialog" class="contact-close"><button class="icon-button" aria-label="Close contact form">×</button></form>
+  <h2 id="contact-title">Contact us</h2>
+  <p>Tell us what you’d like your chatbot to help with.</p>
+  <form id="contact-form" method="post">
+    <input type="hidden" name="_subject" value="New Ruchik AI inquiry">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next">
+    <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+    <label>Your email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+    <input type="hidden" name="Visitor email">
+    <label>What are you looking for? <textarea name="message" rows="4" maxlength="3000" required></textarea></label>
+    <p class="form-note">FormSubmit handles the form. You can also <a href="mailto:urwithmudit@gmail.com">email us directly</a>.</p>
+    <button class="button button-primary" id="contact-submit" type="submit">Send inquiry</button>
+    <p class="form-note" id="contact-status" role="status"></p>
+  </form>
+</dialog>
+</body>
+</html>
+
