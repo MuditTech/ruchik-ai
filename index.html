@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI customer support for businesses and individuals, with an option to run the chatbot in your own environment.">
+<title>Ruchik AI — AI-assisted customer support</title>
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="stylesheet" href="styles.css?v=6">
+<script src="app.js?v=5" defer></script>
+<script src="greetings.js?v=6" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap header-inner">
+  <a class="brand" href="index.html" aria-label="Ruchik AI home"><span class="brand-mark" aria-hidden="true"></span><span>ruchik ai</span></a>
+  <nav class="nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Product</a><a href="examples.html">Examples</a><a href="pricing.html">Pricing</a></nav>
+  <button class="button button-outline contact-trigger" type="button">Contact us <span class="arrow" aria-hidden="true">↗</span></button>
+</div></header>
+<main id="main">
+<section class="wrap hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span></span> AI CUSTOMER SUPPORT</div>
+    <div class="greeting-terminal" role="group" aria-label="Greetings in English and Indian languages">
+      <span id="greeting-language" class="terminal-language" aria-hidden="true">English</span>
+      <div class="terminal-line" aria-hidden="true">
+        <span class="terminal-prompt">&gt;</span>
+        <span id="greeting-word" lang="en">Hello</span><span class="terminal-caret"></span>
+      </div>
+    </div>
+    <h1>Good answers. <em>Less waiting.</em></h1>
+    <p>Give customers a place to get answers, check an order, or reach a person. One AI-assisted chatbot for your store, business, or personal site.</p>
+    <div class="actions"><a class="button button-primary" href="examples.html">Try a live example <span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="pricing.html">Explore pricing <span class="arrow" aria-hidden="true">↗</span></a></div>
+  </div>
+  <figure class="stage" aria-label="Animated example of multiple support requests">
+    <div class="stage-grid" aria-hidden="true"></div>
+    <div class="orbit"></div>
+    <div class="float-layer">
+      <a class="request request-first" href="examples.html?ask=tracking"><span class="request-icon" aria-hidden="true"><i data-icon="box"></i></span><div><small>ORDER LOOKUP</small><strong>Where’s my order?</strong></div><span class="request-answer">Shipped</span></a>
+      <a class="request request-second" href="examples.html?ask=pickup"><span class="request-icon" aria-hidden="true"><i data-icon="return"></i></span><div><small>RETURN PICKUP</small><strong>When is my pickup?</strong></div><span class="request-answer">Friday, 2–6 p.m.</span></a>
+      <a class="request request-third" href="examples.html?ask=handoff"><span class="request-icon" aria-hidden="true"><i data-icon="person"></i></span><div><small>HUMAN HANDOFF</small><strong>Can I speak to someone?</strong></div><span class="request-answer">Passed to staff</span></a>
+    </div>
+    <div class="stage-bottom"><span>Choose a request to replay it</span><span class="stage-bars" aria-hidden="true"><b></b><b></b><b></b></span></div>
+  </figure>
+</section>
+<section class="work">
+<div class="wrap">
+  <div class="section-heading"><h2>What it can help with</h2><a class="text-link" href="examples.html">See it in action <span class="arrow" aria-hidden="true">↗</span></a></div>
+  <div class="feature-grid">
+    <article><span class="feature-icon" data-icon="book" aria-hidden="true"></span><h3>Answer common questions</h3><p>Use your help pages to explain opening hours, delivery, returns, or how to book with you.</p></article>
+    <article><span class="feature-icon" data-icon="box" aria-hidden="true"></span><h3>Look up an order</h3><p>With a store connection, check a customer’s order or pickup status and answer from the record.</p></article>
+    <article><span class="feature-icon" data-icon="person" aria-hidden="true"></span><h3>Pass the chat to a person</h3><p>When a question needs your team, send it along with the details the customer already gave.</p></article>
+  </div>
+</div>
+</section>
+<section class="private-section" id="local-deployment">
+  <div class="wrap private-layout">
+    <div class="private-copy">
+      <p class="private-label">Local deployment</p>
+      <h2>Your chatbot.<br>On your servers.</h2>
+      <p>Run Ruchik AI’s chatbot and model inside your own environment. In a local setup, the model can answer from your help documents and order systems without sending that data to an external model service.</p>
+      <button class="button button-outline contact-trigger" type="button" data-inquiry="I’d like to discuss running Ruchik AI locally on our own infrastructure.">Ask about a private pilot</button>
+    </div>
+    <div class="private-diagram" role="img" aria-label="Support chat, the chatbot model, and the document index all run inside the customer's environment">
+      <div class="diagram-title"><span class="diagram-status" aria-hidden="true"></span>Your environment</div>
+      <div class="diagram-node">Support chat</div>
+      <span class="diagram-connector" aria-hidden="true"></span>
+      <div class="diagram-node diagram-model"><span class="brand-mark" aria-hidden="true"></span> Ruchik AI model</div>
+      <span class="diagram-connector" aria-hidden="true"></span>
+      <div class="diagram-node">Internal documents and systems</div>
+    </div>
+  </div>
+</section>
+<section class="wrap use-cases">
+  <div class="section-heading"><h2>Try it for your business</h2></div>
+  <div class="use-case-grid">
+    <a href="examples.html?business=store&amp;ask=missing"><strong>Online shops</strong><span>See what happens when a return pickup date is missing.</span><span class="use-case-link">Try a return question</span></a>
+    <a href="examples.html?business=service&amp;ask=slots"><strong>Appointment businesses</strong><span>Check a studio’s available appointments and cancellation policy.</span><span class="use-case-link">Try a booking question</span></a>
+    <a href="examples.html?business=creator&amp;ask=access"><strong>Creators and individuals</strong><span>Help a student find their course access email or reach you.</span><span class="use-case-link">Try a course question</span></a>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap foot-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>ruchik ai</span></a><span>AI-assisted customer support.</span><nav aria-label="Footer navigation"><a href="examples.html">Examples</a><a href="pricing.html">Pricing</a></nav></div></footer>
+<dialog class="contact" aria-labelledby="contact-title">
+  <form method="dialog" class="contact-close"><button class="icon-button" aria-label="Close contact form">×</button></form>
+  <h2 id="contact-title">Contact us</h2>
+  <p>Tell us what you’d like your chatbot to help with.</p>
+  <form id="contact-form" method="post">
+    <input type="hidden" name="_subject" value="New Ruchik AI inquiry">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next">
+    <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+    <label>Your email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+    <input type="hidden" name="Visitor email">
+    <label>What are you looking for? <textarea name="message" rows="4" maxlength="3000" required></textarea></label>
+    <p class="form-note">FormSubmit handles the form. You can also <a href="mailto:urwithmudit@gmail.com">email us directly</a>.</p>
+    <button class="button button-primary" id="contact-submit" type="submit">Send inquiry</button>
+    <p class="form-note" id="contact-status" role="status"></p>
+  </form>
+</dialog>
+</body>
+</html>
+
